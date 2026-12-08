@@ -20,3 +20,9 @@ Each entry distinguishes personal contributions, engineering decisions and curre
 - Classification experiments: keep historical results labeled; establish dataset provenance and repeatable evaluation before distributing raw data or claiming a benchmark.
 - Unfinished prototypes and duplicate coursework: retain locally rather than presenting them as completed products.
 - Third-party projects: retain their ownership and licenses; exclude them from original-work claims.
+
+- [Resumable-Forum-Pipeline](https://github.com/hadii522/Resumable-Forum-Pipeline): independent source release with setup, tests and engineering log.
+
+- [Marketplace-Listing-Monitor](https://github.com/hadii522/Marketplace-Listing-Monitor): independent source release with setup, tests and engineering log.
+
+- [Heart-Disease-Classification](https://github.com/hadii522/Heart-Disease-Classification): independent source release with setup, tests and engineering log.
