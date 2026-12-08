@@ -6,7 +6,7 @@ I am a BS Data Science graduate from FAST NUCES Lahore (August 2026), working ac
 
 ## Start here
 
-- [Energy Market Intelligence: application source, setup, tests and evaluation](project-sources/energy-intelligence/README.md)
+- [Energy Market Intelligence: application source, setup, tests and evaluation](https://github.com/hadii522/Energy-Market-Intelligence)
 - [SellerMath: numerical commerce tools](https://github.com/hadii522/SellerMath)
 - [Campus Mart](https://github.com/hadii522/Campus-Mart)
 - [Sixteen detailed project case studies](https://hadii522.github.io/Portfolio/case-studies.html)

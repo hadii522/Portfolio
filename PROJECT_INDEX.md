@@ -4,7 +4,7 @@
 
 | Project | Focus | Evidence |
 | --- | --- | --- |
-| [Energy Market Intelligence](project-sources/energy-intelligence) | Time-series ML, API ingestion, PostgreSQL, interactive research | Dated evaluation, unit/integration tests, browser scenarios, issue register and screenshots |
+| [Energy Market Intelligence](https://github.com/hadii522/Energy-Market-Intelligence) | Time-series ML, API ingestion, PostgreSQL, interactive research | Dated evaluation, unit/integration tests, browser scenarios, issue register and screenshots |
 | [SellerMath](https://github.com/hadii522/SellerMath) | React/Next.js, numerical tools, validation | Public implementation and automated tests |
 | [Campus Mart](https://github.com/hadii522/Campus-Mart) | Marketplace software | Public repository; academic project |
 
