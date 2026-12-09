@@ -23,7 +23,7 @@ node --test tests/server.test.js tests/frontend.test.js
 node scripts/build-static.mjs
 ```
 
-The website preview opens at `http://127.0.0.1:3000`. GitHub Pages deploys the allowlisted `dist/` artifact after tests pass. Application source under `project-sources/` is available through GitHub and is excluded from the website artifact. Each application has its own setup instructions.
+The website preview opens at `http://127.0.0.1:3000`. GitHub Pages deploys the allowlisted `dist/` artifact after tests pass. Each application is maintained in its own GitHub repository with setup instructions, tests and an engineering log. The project index links to the canonical sources.
 
 ## Project selection
 
